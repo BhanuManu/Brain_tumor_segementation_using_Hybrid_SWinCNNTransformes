@@ -1,1 +1,3 @@
 # Brain_tumor_segementation_using_Hybrid_SWinCNNTransformes
+find the model here
+https://github.com/BhanuManu/Brain_tumor_segementation_using_Hybrid_SWinCNNTransformes/releases/tag/V1.0
